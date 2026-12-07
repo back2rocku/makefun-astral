@@ -1,3 +1,4 @@
+"""Entry program: hands in the Astral Age keyframes sheet as /output/entry.png."""
 import os
 import shutil
 
